@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Calculadora de Propinas</string>
+    <string name="title_text">Calculadora de Propinas para&#10;grupos tacaños</string>
+    <string name="monto_label">Monto Total</string>
+    <string name="monto_hint">Monto Total</string>
+    <string name="personas_label">Número de Personas</string>
+    <string name="personas_hint">Número de Personas</string>
+    <string name="propina_label">Propina</string>
+    <string name="otro">Otro</string>
+    <string name="iva_label">Incluir IVA (16%)</string>
+    <string name="calcular">Calcular</string>
+    <string name="limpiar">Limpiar</string>
+</resources>

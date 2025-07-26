@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".MainActivity">
+
+    <!-- Título -->
+
+    <!-- Etiqueta Monto -->
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="374dp"
+        android:layout_height="85dp"
+        android:layout_marginTop="28dp"
+        android:background="@color/turquoise"
+        android:padding="@dimen/padding_medium"
+        android:text="@string/title_text"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="@dimen/title_text_size"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.486"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/labelMonto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/monto_label"
+        android:textSize="@dimen/text_size"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginTop="@dimen/margin_medium" />
+
+    <!-- Input Monto Total -->
+    <EditText
+        android:id="@+id/editTextMonto"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/input_height"
+        android:hint="@string/monto_hint"
+        android:inputType="numberDecimal"
+        android:backgroundTint="@color/input_tint"
+        android:padding="@dimen/padding_small"
+        app:layout_constraintTop_toBottomOf="@id/labelMonto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginEnd="@dimen/margin_medium"
+        android:layout_marginTop="@dimen/margin_small" />
+
+    <!-- Etiqueta Número de Personas -->
+    <TextView
+        android:id="@+id/labelPersonas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/personas_label"
+        android:textSize="@dimen/text_size"
+        app:layout_constraintTop_toBottomOf="@id/editTextMonto"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginTop="@dimen/margin_medium" />
+
+    <!-- Input Número de Personas -->
+    <EditText
+        android:id="@+id/editTextPersonas"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/input_height"
+        android:hint="@string/personas_hint"
+        android:inputType="number"
+        android:backgroundTint="@color/input_tint"
+        android:padding="@dimen/padding_small"
+        app:layout_constraintTop_toBottomOf="@id/labelPersonas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginEnd="@dimen/margin_medium"
+        android:layout_marginTop="@dimen/margin_small" />
+
+    <!-- Etiqueta Propina -->
+    <TextView
+        android:id="@+id/labelPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/propina_label"
+        android:textSize="@dimen/text_size"
+        app:layout_constraintTop_toBottomOf="@id/editTextPersonas"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginTop="@dimen/margin_medium" />
+
+    <!-- RadioGroup -->
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/labelPropina"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginEnd="@dimen/margin_medium"
+        android:layout_marginTop="@dimen/margin_small">
+
+        <RadioButton android:id="@+id/rb10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10%" />
+        <RadioButton android:id="@+id/rb15" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="15%" />
+        <RadioButton android:id="@+id/rb20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20%" />
+        <RadioButton android:id="@+id/rbOtro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/otro" />
+    </RadioGroup>
+    <!-- Campo de Porcentaje Personalizado -->
+    <EditText
+        android:id="@+id/editTextOtro"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/input_height"
+        android:hint="Porcentaje personalizado"
+        android:inputType="numberDecimal"
+        android:visibility="gone"
+        android:backgroundTint="@color/input_tint"
+        android:padding="@dimen/padding_small"
+        app:layout_constraintTop_toBottomOf="@id/radioGroup"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/margin_small"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginEnd="@dimen/margin_medium" />
+
+
+
+
+    <!-- Etiqueta IVA -->
+
+    <!-- Switch -->
+    <Switch
+        android:id="@+id/switchIva"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/labelIva"
+        app:layout_constraintTop_toTopOf="@id/labelIva"
+        android:layout_marginStart="@dimen/margin_small" />
+
+    <!-- Botones de Calcular y de Limpiar-->
+
+    <!-- Resultado del cálculo -->
+
+    <Button
+        android:id="@+id/btnCalcular"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margin_medium"
+        android:layout_marginTop="56dp"
+        android:layout_marginEnd="@dimen/margin_small"
+        android:backgroundTint="@color/button_purple"
+        android:text="@string/calcular"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toStartOf="@id/btnLimpiar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/switchIva" />
+
+    <Button
+        android:id="@+id/btnLimpiar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margin_small"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="@dimen/margin_medium"
+        android:backgroundTint="@color/button_purple"
+        android:text="@string/limpiar"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btnCalcular"
+        app:layout_constraintTop_toTopOf="@id/btnCalcular" />
+
+    <TextView
+        android:id="@+id/labelIva"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="56dp"
+        android:text="@string/iva_label"
+        android:textSize="@dimen/text_size"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/radioGroup" />
+
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin_large"
+        android:background="#F4FFFE"
+        android:padding="@dimen/padding_medium"
+        android:text=""
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnCalcular" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
